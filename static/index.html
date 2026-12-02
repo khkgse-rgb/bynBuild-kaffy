@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05050a">
+<title>KADER OS ULTIMATE</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="freefire.css">
+</head>
+<body>
+<header><b class="logo">KADER OS</b><span id="clock"></span></header>
+<main>
+<section id="ai" class="on"><h2 data-i="ai"></h2><div id="msgs" class="box"></div>
+ <div class="row"><input id="q" data-p="ask"><button id="send" data-i="send"></button><button id="clr" class="ghost" data-i="clear"></button></div></section>
+<section id="net"><h2 data-i="net"></h2><div class="row"><button id="scan" data-i="scan"></button></div><p id="netinfo"></p><div id="devs" class="box"></div></section>
+<section id="srv"><h2 data-i="srv"></h2><div class="row"><input id="sn" data-p="name"><input id="sc" data-p="cmd" dir="ltr"><button id="sadd" data-i="add"></button></div><div id="slist"></div><pre id="slog" class="box" dir="ltr"></pre></section>
+<section id="fil"><h2 data-i="fil"></h2><div class="row"><button id="up" data-i="up"></button><button id="mk" data-i="mkdir"></button><button id="nf" data-i="newfile"></button><input type="file" id="fin" multiple hidden></div><p id="path" dir="ltr"></p><div id="flist" class="box"></div></section>
+<section id="gam"><h2 data-i="gam"></h2><p>Snake — <span data-i="score"></span>: <b id="sco">0</b> · <span data-i="best"></span>: <b id="best">0</b></p>
+ <canvas id="cv" width="320" height="320"></canvas>
+ <div class="row pad"><button data-d="0,-1">▲</button><button data-d="-1,0">◀</button><button data-d="1,0">▶</button><button data-d="0,1">▼</button></div>
+ <div class="row"><button id="play" data-i="play"></button></div></section>
+<section id="sec"><h2 data-i="sec"></h2><div class="row"><input id="tg" data-p="target" dir="ltr"><button id="sscan" data-i="scan"></button></div><div id="sres" class="box"></div></section>
+<section id="mon"><h2 data-i="mon"></h2><div id="bars"></div><p id="monnote"></p></section>
+<section id="set"><h2 data-i="set"></h2>
+ <label data-i="lang"></label><select id="lang"><option value="ar">العربية</option><option value="en">English</option></select>
+ <label>Anthropic API key</label><input id="key" type="password" dir="ltr" placeholder="sk-ant-..."><button id="savekey" data-i="save"></button><p id="keystate"></p></section>
+</main>
+<nav id="nav"></nav><div id="toast"></div>
+<script src="app.js"></script>
+<script src="freefire.js"></script>
+</body></html>
